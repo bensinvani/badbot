@@ -1,0 +1,54 @@
+# =============================================================================
+# Unreal Engine 5 .gitignore for the BadBot project
+# Based on Epic Games' recommended template
+# =============================================================================
+
+# --- Engine-generated folders (regenerated on open / build) ---
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# --- IDE / build artifacts ---
+.vs/
+.vscode/
+.idea/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj/
+*.xcworkspace/
+
+# --- OS junk ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*~
+
+# --- Compiled binaries (will rebuild on user's machine) ---
+*.exe
+*.pdb
+*.dll
+*.so
+*.dylib
+*.app
+
+# --- Plugin Binaries / Intermediate (any plugin under /Plugins) ---
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# --- Crash / log dumps ---
+*.dmp
+*.log
+
+# --- Marketplace asset (cannot be redistributed publicly per Epic EULA) ---
+# Remove this line if you make the repo PRIVATE and want the assets included.
+Content/Asian_Village/
+
+# --- Local config you don't want shared ---
+Config/CrashReportClient.ini
